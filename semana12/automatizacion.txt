@@ -1,0 +1,6 @@
+Evento: Se registra una nueva causa en la plataforma.
+
+Mensaje: "Nueva causa creada en la plataforma. Revisa la información y apóyala si estás de acuerdo."
+
+Información que no debe enviarse por seguridad: números de cédula, teléfonos, direcciones, 
+correos electrónicos, comentarios sensibles y otros datos personales de los usuarios.

@@ -1,0 +1,6 @@
+Un ciudadano crea una causa en la plataforma.
+La información de la causa se registra en la base de datos.
+Otros ciudadanos pueden apoyar la causa.
+El sistema cuenta automáticamente los apoyos recibidos.
+Cuando se cumple el objetivo, el sistema genera un documento PDF con la petición
+para compartirla o presentarla.
